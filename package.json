@@ -1,0 +1,25 @@
+{
+  "name": "dynastio-player-stats",
+  "version": "1.0.0",
+  "description": "Zero-dependency Dynast.io Player Stats Collector, History Store, Leaderboard API & Discord Webhook publisher",
+  "type": "module",
+  "main": "src/index.mjs",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "node scripts/lint.mjs"
+  },
+  "keywords": [
+    "dynastio",
+    "stats",
+    "leaderboard",
+    "discord",
+    "webhook",
+    "nodejs"
+  ],
+  "license": "UNLICENSED",
+  "private": true
+}
